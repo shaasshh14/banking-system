@@ -5,6 +5,7 @@ import com.shashank.banking_system.entity.User;
 import com.shashank.banking_system.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import java.util.List;
 
 @Service
 public class UserService {
@@ -22,4 +23,9 @@ public class UserService {
 
         return repo.save(u);
     }
+
+    public List<User> getAllUsers() {
+        return repo.findAll();
+    }
+
 }
